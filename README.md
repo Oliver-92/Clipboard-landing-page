@@ -29,8 +29,8 @@ Los usuarios deberían poder:
 
 ### Links
 
-- [Solución](https://www.frontendmentor.io/solutions/responsive-landing-page-using-flexbox-fqHvc0n0Ei)
-- [URL del sitio](https://oliver-92.github.io/Fylo-Landing-Page/)
+- [Solución](https://www.frontendmentor.io/solutions/clipboard-landing-page-using-css-flexbox-UQPQxy2j3y)
+- [URL del sitio](https://oliver-92.github.io/Clipboard-landing-page/)
 
 ## Mi proceso
 
